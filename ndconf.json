@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "name": "pkg-test",
+    "ver": "0.0.0",
+    "main": "main.nd",
+    "dependencies": []
+  },
+  "needs": []
+}
